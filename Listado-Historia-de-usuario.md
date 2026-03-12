@@ -2,7 +2,7 @@
 |-----------|-------------|---------|
 |[HU001](HU001)|Como visitante quiero poder crear una cuenta en la página web para poder realizar pedidos y acceder a mis compras anteriores.|
 |[HU002](HU002)|Iniciar sesión |Como usuario registrado quiero poder iniciar sesión con mi correo y contraseña para acceder a mi cuenta y carrito de compras.|
-|[HU003](HU003)|Como usuario quiero poder ver todos los productos de maquillaje disponibles con sus imágenes, nombres y precios para elegir lo que deseo comprar.|
+|[HU003](HU003)|Ver catálogo de productos|Como usuario quiero poder ver todos los productos de maquillaje disponibles con sus imágenes, nombres y precios para elegir lo que deseo comprar.|
 |[HU004](HU004)|Filtrar productos|Como usuario quiero poder filtrar los productos por categoría (labios, ojos, rostro, etc.), precio y marca para encontrar fácilmente lo que busco.|
 |[HU005](HU005)|Ver detalle del producto|Como usuario quiero poder ver la información detallada de un producto (descripción, tonos disponibles, precio) para tomar una decisión de compra informada.|
 |[HU006](HU006)|Agregar al carrito|Como usuario quiero poder agregar productos al carrito de compras para acumular los artículos que deseo comprar en una sola sesión.|
