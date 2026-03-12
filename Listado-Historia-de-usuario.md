@@ -9,7 +9,7 @@
 |[HU007](HU007)|Gestionar carrito|Como usuario quiero poder ver, modificar cantidades y eliminar productos de mi carrito de compras para tener control sobre mi pedido antes de pagar.|
 |[HU008](HU008)|Realizar pedido|Como usuario quiero poder confirmar mi pedido indicando dirección de entrega y método de pago para completar mi compra de manera exitosa.|
 |[HU009](HU009)|Ver redes sociales de la marca|Como usuario quiero poder ver los enlaces a las redes sociales de la marca desde la página web para seguirla y estar al tanto de sus novedades y promociones.|
-|[HU010](HU010)|Generar recibo|Como usuario quiero recibir un recibo o comprobante de pago al finalizar mi compra para tener un registro de la transacción realizada.|
+|[HU010](HU010)|Contactar con la tienda|Como usuario quiero poder contactar con la tienda desde la página web para resolver dudas sobre productos, pedidos o cualquier inconveniente que tenga.|
 |[HU011](HU011)|Consultar historial de pedidos|Como usuario registrado quiero poder ver el historial de todos mis pedidos anteriores con su estado para hacer seguimiento de mis compras.|
 |[HU012](HU012)|Ver productos destacados|Como usuario quiero poder ver los productos destacados o más vendidos en la página principal para conocer rápidamente las mejores opciones disponibles.|
 |[HU013](HU013)|Administrar productos|Como administrador quiero poder agregar, editar y eliminar productos del catálogo para mantener actualizada la oferta de la tienda.|
