@@ -8,7 +8,7 @@
 |[HU006](HU006)|Agregar al carrito|Como usuario quiero poder agregar productos al carrito de compras para acumular los artículos que deseo comprar en una sola sesión.|
 |[HU007](HU007)|Gestionar carrito|Como usuario quiero poder ver, modificar cantidades y eliminar productos de mi carrito de compras para tener control sobre mi pedido antes de pagar.|
 |[HU008](HU008)|Realizar pedido|Como usuario quiero poder confirmar mi pedido indicando dirección de entrega y método de pago para completar mi compra de manera exitosa.|
-|[HU009](HU009)|Pagar en línea|Como usuario quiero poder pagar mi pedido con tarjeta de crédito/débito o pago por nequi directamente en la página para completar mi compra sin salir del sitio.|
+|[HU009](HU009)|Ver redes sociales de la marca|Como usuario quiero poder ver los enlaces a las redes sociales de la marca desde la página web para seguirla y estar al tanto de sus novedades y promociones.|
 |[HU010](HU010)|Generar recibo|Como usuario quiero recibir un recibo o comprobante de pago al finalizar mi compra para tener un registro de la transacción realizada.|
 |[HU011](HU011)|Consultar historial de pedidos|Como usuario registrado quiero poder ver el historial de todos mis pedidos anteriores con su estado para hacer seguimiento de mis compras.|
 |[HU012](HU012)|Ver productos destacados|Como usuario quiero poder ver los productos destacados o más vendidos en la página principal para conocer rápidamente las mejores opciones disponibles.|
