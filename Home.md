@@ -1,5 +1,4 @@
-Plataforma Web Beauty by Salome Galindo 
-##
+## Plataforma Web Beauty by Salome Galindo 
 Es un emprendimiento de maquillaje, skincare y accesorios ubicado en Espinal/Ibagué, que actualmente gestiona todas sus ventas a través de Instagram. Si bien esta red social le ha permitido construir una comunidad inicial, el modelo presenta limitaciones importantes: los clientes deben contactar manualmente a la vendedora para consultar precios y disponibilidad, no existe un proceso de compra estructurado, y la visibilidad de los productos depende del algoritmo de la plataforma. Esto genera fricción en la experiencia del cliente, pérdida de ventas potenciales y una capacidad limitada para crecer como negocio.
 ## Unibagué
 ### El equipo está compuesto por: 
