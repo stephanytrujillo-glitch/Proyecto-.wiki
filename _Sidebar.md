@@ -5,9 +5,9 @@
 
 ## Diseño
 
-**User Flow:** [Representación gráfica del recorrido principal del usuario](User-Flow)
+**User Flow:** [User-Flow](User-Flow)
 
-**Mock-ups:** [Prototipos de las pantallas clave que muestren la interfaz preliminar](Mock-ups)
+**Mock-ups:** [Mock-ups](Mock-ups)
 
 **Diagramas:** [Clases, secuencia, E-R, casos de uso](Diagramas)
 
