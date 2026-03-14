@@ -11,10 +11,13 @@
 
 ## Diagramas
 
-[Diagrama Clases](Diagrama Clases)
-[Diagrama Secuencias](Diagrama Secuencias)
-[Diagrama Entidad Relación](Diagrama Entidad Relación)
-[Diagrama Casos de Uso](Diagrama Casos de Uso)
+[Diagrama Clases](Diagrama-Clases)
+
+[Diagrama Secuencias](Diagrama-Secuencias)
+
+[Diagrama Entidad Relación](Diagrama-Entidad-Relacion)
+
+[Diagrama Casos de Uso](Diagrama-Casos-de-Uso)
 
 --------------------------------------
 
