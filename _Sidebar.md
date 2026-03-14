@@ -9,12 +9,19 @@
 
 --------------------------------------
 
+## Diagramas
+
+[Diagrama Clases](Diagrama Clases)
+[Diagrama Secuencias](Diagrama Secuencias)
+[Diagrama Entidad Relación](Diagrama Entidad Relación)
+[Diagrama Casos de Uso](Diagrama Casos de Uso)
+
+--------------------------------------
+
 ## Diseño
 
 [User-Flow](User-Flow)
 
 [Mock-ups](Mock-ups)
-
-[Clases, secuencia, E-R, casos de uso](Diagramas)
 
 [Lenguajes y tecnologías que se usarán](Herramientas)
