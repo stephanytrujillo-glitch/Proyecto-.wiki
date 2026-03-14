@@ -1,5 +1,3 @@
-## Diagramas
-
 ### [Diagrama de Clases](Diagrama-Clases)
 
 ### [Diagrama de Secuencia](Diagrama-Secuencia)
