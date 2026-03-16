@@ -15,11 +15,11 @@ SQL: Descripción: Lenguaje de consulta para gestionar la base de datos relacion
 
 3. Base de Datos:
 
-MySQL: Sistema de gestión de bases de datos relacional open source. Justificación: El equipo lo ha utilizado durante la universidad, lo que garantiza familiaridad con su uso. Es ideal para manejar las relaciones entre usuarios, productos, pedidos y pagos definidas en el diagrama ER.
-MySQL Workbench: Herramienta visual para diseño y administración de bases de datos MySQL. Justificación: Facilita la creación del esquema de la base de datos, la ejecución de consultas y la visualización del diagrama ER directamente sobre la base de datos.
+- MySQL: Sistema de gestión de bases de datos relacional open source. Justificación: El equipo lo ha utilizado durante la universidad, lo que garantiza familiaridad con su uso. Es ideal para manejar las relaciones entre usuarios, productos, pedidos y pagos definidas en el diagrama ER.
+- MySQL Workbench: Herramienta visual para diseño y administración de bases de datos MySQL. Justificación: Facilita la creación del esquema de la base de datos, la ejecución de consultas y la visualización del diagrama ER directamente sobre la base de datos.
 
 4. Herramientas de Desarrollo:
 
-Visual Studio Code: Editor de código gratuito con extensiones útiles para desarrollo web. Justificación: Utilizado por todo el equipo durante la carrera. No requiere licencias y tiene soporte para JavaScript, Java, Python, HTML y CSS.
-Git + GitHub (plan gratuito): Sistema de control de versiones y repositorio en la nube. Justificación: Permite colaborar en el proyecto y mantener el historial de cambios sin ningún costo.
-Postman (versión gratuita): Herramienta para probar APIs y endpoints del backend. Justificación: Permite verificar que las funciones de registro, pedidos, pagos y notificaciones funcionen correctamente antes de integrarlas al frontend.
+- Visual Studio Code: Editor de código gratuito con extensiones útiles para desarrollo web. Justificación: Utilizado por todo el equipo durante la carrera. No requiere licencias y tiene soporte para JavaScript, Java, Python, HTML y CSS.
+- Git + GitHub (plan gratuito): Sistema de control de versiones y repositorio en la nube. Justificación: Permite colaborar en el proyecto y mantener el historial de cambios sin ningún costo.
+- Postman (versión gratuita): Herramienta para probar APIs y endpoints del backend. Justificación: Permite verificar que las funciones de registro, pedidos, pagos y notificaciones funcionen correctamente antes de integrarlas al frontend.
