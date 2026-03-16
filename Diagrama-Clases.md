@@ -1,2 +1,4 @@
 
-<img width="2420" height="1913" alt="Diagrama en blanco (1)" src="https://github.com/user-attachments/assets/e1039cc0-684f-4548-a327-c5676743b75a" />
+<img width="2360" height="1913" alt="Diagrama en blanco (2)" src="https://github.com/user-attachments/assets/f644b4e5-ab82-4d69-822f-2b3345162949" />
+
+
