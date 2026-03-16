@@ -33,3 +33,7 @@ Total IA (opcional, 1 mes de desarrollo): $ 40 USD ≈ $ 168.000 COP
 - Todas las tecnologías base del proyecto son open source o tienen plan gratuito suficiente para el alcance académico.
 
 Total Licencias: $ 0
+
+## Total del proyecto:
+
+Total General del Proyecto: $ 0 — $ 168.000 COP
