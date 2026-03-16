@@ -29,3 +29,9 @@
 ## Herramientas que se utilizarán
 
 - [Herramientas](Herramientas)
+
+--------------------------------------
+
+## Estimacion de costos
+
+- [Estimacion de costos](Estimacion de costos)
