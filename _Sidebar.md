@@ -24,4 +24,8 @@
 
 - [Mock-ups](Mock-ups)
 
-- [Lenguajes y tecnologías que se usarán](Herramientas)
+--------------------------------------
+
+## Herramientas que se utilizarán
+
+- [Herramientas](Herramientas)
