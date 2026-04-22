@@ -20,3 +20,27 @@
 | HU0018 |  Descargar recibo PDF | Alta | 8 | Sprint 4 | 
 | HU0019 |  Ver resumen del pedido | Baja | 2 | Sprint 2 | 
 | HU0020 |  Notificaciones por correo | Alta | 13 | Sprint 4 | 
+
+
+
+### Resumen por Sprint 
+
+| Sprint | Semanas |  Story Ponits | Estado | 
+|--------|---------|---------------|--------|
+| Sprint 1 | semana 1-2 | 21 SP | Completado |  
+| Sprint 2 | semana 3-4 | 25 SP | Completado |  
+| Sprint 3 | semana 5-6 | 26 SP | Completado | 
+| Sprint 4 | semana 7-8 | 32 SP | Pendiente |   
+
+
+
+### Estimacion de costos
+
+- Equipo: 3 desarrolladores perfil junior
+- Tarifa: $8.40 USD/hora (valor medio colombia)
+- Horas por persona: ~70 horas
+- **Costo total estimado: $1,747 USD**
+
+
+
+
