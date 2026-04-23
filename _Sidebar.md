@@ -35,3 +35,7 @@
 ## Estimacion de costos
 
 - [Estimacion de costos](Estimacion-de-costos)
+
+## Calidad 
+
+- [Gestión de riesgos de Software](Gestión-de-riesgos-de-Software)
