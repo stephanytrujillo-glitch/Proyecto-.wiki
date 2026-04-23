@@ -1,4 +1,4 @@
 
-<img width="2034" height="1573" alt="Diagrama en blanco (3)" src="https://github.com/user-attachments/assets/9c4e772e-1af3-4e20-ab02-eb70cb7787e0" />
 
 
+<img width="1600" height="1237" alt="d3757a3f-2e16-4029-be85-642b594ea649" src="https://github.com/user-attachments/assets/52006393-9d7d-4a47-b02a-9f01d8ee907c" />
